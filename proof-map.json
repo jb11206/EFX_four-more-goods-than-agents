@@ -1,0 +1,802 @@
+{
+  "schema_version": 1,
+  "endpoint": "EFXExcessFour.excess_four",
+  "meaning": "Existence for n >= 1, n+4 labelled goods, and nonnegative additive real values; all physical deletions.",
+  "statement": "EFXExcessFour.ExcessFourStatement",
+  "proof_editions": {
+    "short": "proof/short-proof.tex",
+    "full": "proof/EFX_EXCESS_FOUR_MANUSCRIPT.tex",
+    "numbering": "No shared numbering presumed",
+    "reconstruction": "proof/proof-reconstruction.md"
+  },
+  "verification": "VERIFY.md",
+  "stages": [
+    {
+      "stage": "Statement",
+      "path": "lean/EFXExcessFour/Core.lean",
+      "line": 61,
+      "declaration": "EFXExcessFour.ExcessFourStatement"
+    },
+    {
+      "stage": "Maximal partial EFX",
+      "path": "lean/EFXExcessFour/Maximal.lean",
+      "line": 24,
+      "declaration": "EFXExcessFour.exists_lex_maximal"
+    },
+    {
+      "stage": "Physical inventory",
+      "path": "lean/EFXExcessFour/Inventory.lean",
+      "line": 84,
+      "declaration": "EFXExcessFour.terminal_shape_of_three_nonsingletons"
+    },
+    {
+      "stage": "Terminal reduction",
+      "path": "lean/EFXExcessFour/Terminal.lean",
+      "line": 20,
+      "declaration": "EFXExcessFour.positive_generic_terminal_profile"
+    },
+    {
+      "stage": "Normalised anchor",
+      "path": "lean/EFXExcessFour/TerminalAnchor.lean",
+      "line": 35,
+      "declaration": "EFXExcessFour.positive_generic_counterexample_normalized"
+    },
+    {
+      "stage": "Shared entry and ranking",
+      "path": "lean/EFXExcessFour/NormalizedSharedReduction.lean",
+      "line": 53,
+      "declaration": "EFXExcessFour.normalized_anchor_ranked_shared_data"
+    },
+    {
+      "stage": "Shared guards",
+      "path": "lean/EFXExcessFour/SharedFinalConsequences.lean",
+      "line": 151,
+      "declaration": "EFXExcessFour.shared_final_consequences"
+    },
+    {
+      "stage": "Final matching witness",
+      "path": "lean/EFXExcessFour/FinalMatchingWitness.lean",
+      "line": 28,
+      "declaration": "EFXExcessFour.exists_final_matching_witness"
+    },
+    {
+      "stage": "Final matching contradiction",
+      "path": "lean/EFXExcessFour/FinalSharedMatching.lean",
+      "line": 12,
+      "declaration": "EFXExcessFour.ranked_shared_matching_impossible"
+    },
+    {
+      "stage": "Positive-generic endpoint",
+      "path": "lean/EFXExcessFour/MainProof.lean",
+      "line": 42,
+      "declaration": "EFXExcessFour.positive_generic_excess_four"
+    },
+    {
+      "stage": "Transfer to weak valuations",
+      "path": "lean/EFXExcessFour/Perturbation.lean",
+      "line": 126,
+      "declaration": "EFXExcessFour.generic_existence_implies_nonnegative"
+    },
+    {
+      "stage": "Public endpoint",
+      "path": "lean/EFXExcessFour/MainProof.lean",
+      "line": 57,
+      "declaration": "EFXExcessFour.excess_four"
+    }
+  ],
+  "module_prefix": "lean/EFXExcessFour/",
+  "imports": {
+    "ActiveGraph": [
+      "ProfileConstruction",
+      "MarkedEdges",
+      "ProfileSymmetry"
+    ],
+    "AlternatingCuts": [
+      "OptimalCapture",
+      "Endgame"
+    ],
+    "Anchor": [
+      "ActiveGraph",
+      "SingletonCollapse"
+    ],
+    "AnchorExchanges": [
+      "SingleTarget"
+    ],
+    "Arithmetic": [],
+    "BaseAlternatingCut": [
+      "InitialCut"
+    ],
+    "BestPair": [
+      "OptimalCapture"
+    ],
+    "Capture": [],
+    "Core": [],
+    "CoreBounds": [
+      "Sources"
+    ],
+    "CutAncestors": [
+      "SharedOriginCut"
+    ],
+    "CutCompletion": [
+      "BaseAlternatingCut",
+      "ForkCompletion",
+      "IndexedMenus"
+    ],
+    "CutTripleSafety": [
+      "SupportedCuts"
+    ],
+    "Cycles": [
+      "Capture",
+      "Maximal"
+    ],
+    "DeadMenu": [
+      "ForkCompletion",
+      "PrivateTransfers",
+      "ForkBranches",
+      "MarkedElimination"
+    ],
+    "DeadRegionCrosses": [
+      "EarlyDead"
+    ],
+    "DeadSpokes": [
+      "DeadMenu",
+      "PrivateTransfers"
+    ],
+    "DetachedMenus": [
+      "PrivateInitialEntries"
+    ],
+    "DetachedSingletonMenu": [
+      "PrivateAnchorMenus",
+      "GuardCutBounds"
+    ],
+    "DirectGuardMenus": [
+      "NondeadPairs"
+    ],
+    "EarlyDead": [
+      "ThreeSources",
+      "DeadSpokes",
+      "Anchor",
+      "AnchorExchanges",
+      "DirectGuardMenus"
+    ],
+    "Endgame": [
+      "Maximal"
+    ],
+    "Exchange": [
+      "Maximal"
+    ],
+    "FillOldMatching": [
+      "OldMatchingExtraction"
+    ],
+    "FinalCapture": [
+      "FinalTripleGuard"
+    ],
+    "FinalCaptureInventory": [
+      "FinalCapture"
+    ],
+    "FinalCapturedPaths": [
+      "FinalCaptureInventory",
+      "FinalPairDispatch"
+    ],
+    "FinalCapturedSourceTests": [
+      "FinalOldTailMenus"
+    ],
+    "FinalFavouriteChoice": [
+      "FinalPairDispatch",
+      "FinalRestoreTests",
+      "SharedHolderPairs",
+      "SharedPriorities"
+    ],
+    "FinalFavouriteMenus": [
+      "FinalSourceBounds"
+    ],
+    "FinalMatchingFamily": [
+      "SingletonRows"
+    ],
+    "FinalMatchingInventory": [
+      "FinalMatchingFamily"
+    ],
+    "FinalMatchingRemainder": [
+      "FinalMatchingSupport",
+      "SourceAssembly"
+    ],
+    "FinalMatchingSupport": [
+      "FinalMatchingInventory"
+    ],
+    "FinalMatchingWitness": [
+      "FinalFavouriteChoice"
+    ],
+    "FinalOldTailMenus": [
+      "FinalCaptureInventory"
+    ],
+    "FinalPairDispatch": [
+      "FinalTwoPaths",
+      "SharedCRegionBounds",
+      "SharedOppositePaths"
+    ],
+    "FinalRestoreTests": [
+      "FinalCapturedSourceTests"
+    ],
+    "FinalSharedMatching": [
+      "FinalMatchingWitness",
+      "FinalCapturedPaths"
+    ],
+    "FinalSourceBounds": [
+      "FinalSourceMenus"
+    ],
+    "FinalSourceFloors": [
+      "FinalMatchingRemainder",
+      "SharedHolderTests"
+    ],
+    "FinalSourceMenus": [
+      "FinalSourceFloors"
+    ],
+    "FinalTripleGuard": [
+      "FinalFavouriteMenus"
+    ],
+    "FinalTwoPaths": [
+      "SharedTripleMenus",
+      "FinalMatchingRemainder",
+      "FiniteMenus"
+    ],
+    "FiniteMenus": [
+      "Core"
+    ],
+    "ForeignFavouriteCases": [
+      "ForeignFavouritePaths",
+      "ActiveGraph"
+    ],
+    "ForeignFavouritePaths": [
+      "FourRowMenus",
+      "TargetNormalization"
+    ],
+    "ForkBranches": [
+      "ForkCompletion",
+      "PrivateTransfers"
+    ],
+    "ForkCompletion": [
+      "OpposingPaths",
+      "ProfileSymmetry",
+      "RegionalBounds",
+      "TwoPathReassignment",
+      "IndexedMenus"
+    ],
+    "FourRowMenus": [
+      "ForkCompletion",
+      "IndexedMenus"
+    ],
+    "GuardCutBounds": [
+      "GuardCuts",
+      "SharedOriginCut"
+    ],
+    "GuardCuts": [
+      "BaseAlternatingCut",
+      "VacantMenus"
+    ],
+    "GuardMenuDichotomy": [
+      "CutCompletion"
+    ],
+    "IndexedMenus": [
+      "OpposingPaths"
+    ],
+    "InitialCut": [
+      "AlternatingCuts",
+      "OpposingPaths"
+    ],
+    "InitialGuard": [
+      "SingleTarget"
+    ],
+    "InitialGuardNondead": [
+      "NormalizedAnchor",
+      "NoSecondCompletion",
+      "TwoSupportedFinal"
+    ],
+    "InitialGuardPriority": [
+      "DirectGuardMenus",
+      "SingletonCollapse"
+    ],
+    "InitialGuardShared": [
+      "NormalizedAnchor",
+      "OwnFavouriteDead",
+      "InitialGuardPriority"
+    ],
+    "InitialSharedEntry": [
+      "InitialGuardNondead",
+      "InitialGuardShared",
+      "SharedEntries"
+    ],
+    "Inventory": [
+      "Core"
+    ],
+    "MainProof": [
+      "TerminalAnchor",
+      "NormalizedSharedReduction",
+      "SharedFinalConsequences",
+      "FinalSharedMatching",
+      "Perturbation"
+    ],
+    "MarkedCompletion": [
+      "DeadSpokes",
+      "MarkedMenus"
+    ],
+    "MarkedDead": [
+      "MarkedCompletion"
+    ],
+    "MarkedEdges": [
+      "MarkedSupport"
+    ],
+    "MarkedElimination": [
+      "ActiveGraph",
+      "MultiPathMenus",
+      "RegionalBounds"
+    ],
+    "MarkedMenus": [
+      "MarkedElimination",
+      "ForkCompletion"
+    ],
+    "MarkedSupport": [
+      "OpposingPaths",
+      "PriorityPaths"
+    ],
+    "Matching": [],
+    "MatchingPaths": [
+      "Cycles"
+    ],
+    "Maximal": [
+      "Core"
+    ],
+    "MultiPathMenus": [
+      "MarkedEdges"
+    ],
+    "NoSecondBase": [
+      "PrivateAnchorMenus",
+      "InitialGuardPriority",
+      "SupportedCuts",
+      "CutAncestors",
+      "GuardCutBounds"
+    ],
+    "NoSecondCompletion": [
+      "NoSecondPriority"
+    ],
+    "NoSecondEntries": [
+      "NoSecondBase"
+    ],
+    "NoSecondHighEntry": [
+      "NoSecondEntries",
+      "CutCompletion"
+    ],
+    "NoSecondPriority": [
+      "NoSecondSourceMenus",
+      "Anchor"
+    ],
+    "NoSecondSourceMenus": [
+      "NoSecondHighEntry",
+      "GuardMenuDichotomy"
+    ],
+    "NondeadBounds": [
+      "NondeadPriority",
+      "FiniteMenus"
+    ],
+    "NondeadClosing": [
+      "NondeadPoolPairs"
+    ],
+    "NondeadExchanges": [
+      "NondeadBounds"
+    ],
+    "NondeadMarked": [
+      "SoleMarkedGraph",
+      "Arithmetic"
+    ],
+    "NondeadMenu": [
+      "NondeadMarked"
+    ],
+    "NondeadPairs": [
+      "NondeadPool"
+    ],
+    "NondeadPool": [
+      "AnchorExchanges",
+      "SharedOriginCut"
+    ],
+    "NondeadPoolPairs": [
+      "NondeadSpokes"
+    ],
+    "NondeadPriority": [
+      "NondeadMenu"
+    ],
+    "NondeadSource": [
+      "NondeadExchanges"
+    ],
+    "NondeadSpokes": [
+      "NondeadSource"
+    ],
+    "NormalizedAnchor": [
+      "EarlyDead",
+      "InitialGuard"
+    ],
+    "NormalizedSharedReduction": [
+      "InitialSharedEntry",
+      "SourceDeadCompletion"
+    ],
+    "OldMatchingExtraction": [
+      "OverlappingCapture"
+    ],
+    "OldPermutationMatching": [
+      "OldMatchingExtraction",
+      "SingletonRows"
+    ],
+    "OpposingPaths": [
+      "PrivateEntries",
+      "CoreBounds",
+      "Reassignment"
+    ],
+    "OptimalCapture": [
+      "Cycles"
+    ],
+    "OutsideCapturedMatching": [
+      "OutsideThreeHoles",
+      "FillOldMatching",
+      "SourceAssembly"
+    ],
+    "OutsideCurrentExtension": [
+      "OutsideExtension",
+      "SourceInventoryReplacement"
+    ],
+    "OutsideExtension": [
+      "OutsideMatchingInventory",
+      "SourceAssembly"
+    ],
+    "OutsideMatchingFamily": [
+      "SingletonRows",
+      "SharedOppositeTests",
+      "OverlappingCapture"
+    ],
+    "OutsideMatchingInventory": [
+      "OutsideMatchingFamily",
+      "OldPermutationMatching",
+      "FinalMatchingFamily"
+    ],
+    "OutsideOldReference": [
+      "OutsideMatchingInventory"
+    ],
+    "OutsideThreeHoles": [
+      "OutsideOldReference",
+      "Matching"
+    ],
+    "OverlappingCapture": [
+      "OptimalCapture"
+    ],
+    "OwnFavouriteAnchor": [
+      "OwnFavouriteGuard",
+      "SourceGuardGate",
+      "InitialGuard",
+      "Anchor"
+    ],
+    "OwnFavouriteDead": [
+      "OwnFavouriteAnchor"
+    ],
+    "OwnFavouriteGuard": [
+      "SupportedComplement",
+      "DetachedSingletonMenu",
+      "FiniteMenus"
+    ],
+    "PathExchange": [
+      "Cycles",
+      "Exchange"
+    ],
+    "PathOrientation": [
+      "MatchingPaths"
+    ],
+    "Perturbation": [
+      "Core"
+    ],
+    "PriorityPaths": [
+      "Endgame",
+      "PathExchange"
+    ],
+    "PrivateAnchorMenus": [
+      "NondeadPairs",
+      "IndexedMenus"
+    ],
+    "PrivateEntries": [
+      "Sources"
+    ],
+    "PrivateInitialEntries": [
+      "CutAncestors",
+      "PrivateAnchorMenus"
+    ],
+    "PrivateTransfers": [
+      "IndexedMenus",
+      "ForkCompletion"
+    ],
+    "ProfileConstruction": [
+      "Terminal",
+      "OpposingPaths"
+    ],
+    "ProfileSymmetry": [
+      "OpposingPaths"
+    ],
+    "Reassignment": [
+      "Inventory",
+      "Maximal"
+    ],
+    "RegionalBounds": [
+      "MultiPathMenus",
+      "ProfileConstruction"
+    ],
+    "SafeEnlargement": [
+      "Endgame"
+    ],
+    "SharedCRegionBounds": [
+      "SharedGuardBounds"
+    ],
+    "SharedEntries": [
+      "DetachedMenus",
+      "EarlyDead"
+    ],
+    "SharedEntryCut": [
+      "SharedSourceTests",
+      "GuardCutBounds"
+    ],
+    "SharedFavouriteExclusion": [
+      "SharedSupportedKernel",
+      "SharedSourceFavourite",
+      "SharedGuardClassification"
+    ],
+    "SharedFinalConsequences": [
+      "SharedSupportedKernel",
+      "SharedFavouriteExclusion",
+      "SharedGuardClassification",
+      "SharedOppositeAlpha",
+      "SharedUniqueXCompletion",
+      "SharedSourceSwap"
+    ],
+    "SharedGuardBounds": [
+      "SharedHolderTests",
+      "RegionalBounds"
+    ],
+    "SharedGuardClassification": [
+      "SharedSecondPrivate",
+      "SharedOtherEntryGuard",
+      "SharedOriginalGuard"
+    ],
+    "SharedHolderPairs": [
+      "SharedHolderTests"
+    ],
+    "SharedHolderTests": [
+      "SharedEntryCut"
+    ],
+    "SharedOldSafety": [
+      "SharedPrivateGuards"
+    ],
+    "SharedOppositeAlpha": [
+      "SharedOppositeTests"
+    ],
+    "SharedOppositePaths": [
+      "SharedGuardBounds"
+    ],
+    "SharedOppositeTests": [
+      "SharedOppositePaths"
+    ],
+    "SharedOriginCut": [
+      "BaseAlternatingCut",
+      "ProfileSymmetry"
+    ],
+    "SharedOriginalGuard": [
+      "SharedSupportedTests"
+    ],
+    "SharedOtherEntryGuard": [
+      "SharedPrivateGuards"
+    ],
+    "SharedPriorities": [
+      "SharedGuardBounds",
+      "InitialGuardShared"
+    ],
+    "SharedPrivateGuards": [
+      "ThreeDetachedMenus"
+    ],
+    "SharedSecondPrivate": [
+      "SharedTripleMenus"
+    ],
+    "SharedSourceFavourite": [
+      "SharedPriorities",
+      "SharedCRegionBounds",
+      "SharedOppositeTests",
+      "SourceCutPacking"
+    ],
+    "SharedSourceSwap": [
+      "SharedOppositeTests"
+    ],
+    "SharedSourceTests": [
+      "SharedEntries"
+    ],
+    "SharedSupportedCurrent": [
+      "OutsideExtension",
+      "SharedSupportedTests",
+      "SafeEnlargement"
+    ],
+    "SharedSupportedHigh": [
+      "OutsideCapturedMatching",
+      "SharedSupportedTests"
+    ],
+    "SharedSupportedKernel": [
+      "OutsideCurrentExtension",
+      "SharedSupportedCurrent",
+      "SharedSupportedHigh"
+    ],
+    "SharedSupportedTests": [
+      "SharedOppositeTests"
+    ],
+    "SharedTripleMenus": [
+      "SharedOldSafety",
+      "ForeignFavouriteCases"
+    ],
+    "SharedUniqueCut": [
+      "SharedOppositeAlpha"
+    ],
+    "SharedUniqueXCompletion": [
+      "SharedUniqueXPaths"
+    ],
+    "SharedUniqueXPaths": [
+      "SharedUniqueCut"
+    ],
+    "SingleTarget": [
+      "ForeignFavouriteCases",
+      "ActiveGraph"
+    ],
+    "SingletonCollapse": [
+      "OpposingPaths"
+    ],
+    "SingletonRows": [
+      "SharedEntries",
+      "CutCompletion",
+      "OptimalCapture",
+      "PathOrientation",
+      "BestPair"
+    ],
+    "SoleMarkedGraph": [
+      "MarkedDead"
+    ],
+    "SourceAssembly": [
+      "SingletonRows"
+    ],
+    "SourceCutPacking": [
+      "GuardCuts",
+      "SharedOriginCut"
+    ],
+    "SourceDeadCompletion": [
+      "SourceDeadEarly"
+    ],
+    "SourceDeadCrossBounds": [
+      "SourceDeadSetup",
+      "AnchorExchanges"
+    ],
+    "SourceDeadEarly": [
+      "SourceDeadMenus"
+    ],
+    "SourceDeadFavourite": [
+      "SourceDeadCrossBounds",
+      "DeadRegionCrosses"
+    ],
+    "SourceDeadMenus": [
+      "SourceDeadTargets"
+    ],
+    "SourceDeadSetup": [
+      "SourceGuardDead",
+      "PriorityPaths"
+    ],
+    "SourceDeadTargets": [
+      "SourceDeadFavourite"
+    ],
+    "SourceDisplacements": [
+      "MultiPathMenus"
+    ],
+    "SourceGuardDead": [
+      "OwnFavouriteDead"
+    ],
+    "SourceGuardGate": [
+      "SourceGuardSetup",
+      "SourceProtectedPath"
+    ],
+    "SourceGuardSetup": [
+      "SupportedComplement",
+      "GuardMenuDichotomy"
+    ],
+    "SourceInventoryReplacement": [
+      "SourceAssembly"
+    ],
+    "SourceMenuCut": [
+      "SourceCutPacking"
+    ],
+    "SourceProtectedPath": [
+      "SourceDisplacements",
+      "ForkCompletion"
+    ],
+    "SourceSupportedCuts": [
+      "SupportedCuts",
+      "MultiPathMenus"
+    ],
+    "Sources": [
+      "Endgame",
+      "PathExchange"
+    ],
+    "SupportedComplement": [
+      "TwoSupportedFinal",
+      "ForeignFavouriteCases"
+    ],
+    "SupportedCuts": [
+      "GuardCuts",
+      "ForkCompletion",
+      "ProfileSymmetry",
+      "IndexedMenus"
+    ],
+    "SupportedPrivateCompletion": [
+      "SupportedCuts"
+    ],
+    "SupportedSourceMenus": [
+      "SupportedPrivateCompletion",
+      "CutCompletion"
+    ],
+    "TargetNormalization": [
+      "RegionalBounds",
+      "FiniteMenus",
+      "SourceDisplacements"
+    ],
+    "Terminal": [
+      "Inventory",
+      "TwoNonsingleton",
+      "Perturbation"
+    ],
+    "TerminalAnchor": [
+      "NormalizedAnchor",
+      "ZeroMarks"
+    ],
+    "ThreeDetachedMenus": [
+      "SharedGuardBounds"
+    ],
+    "ThreeDonorMenus": [
+      "IndexedMenus",
+      "MultiPathMenus"
+    ],
+    "ThreeSources": [
+      "ForkBranches"
+    ],
+    "TwoNonsingleton": [
+      "PathExchange",
+      "Endgame",
+      "Sources"
+    ],
+    "TwoPathReassignment": [
+      "OpposingPaths"
+    ],
+    "TwoSupportedCuts": [
+      "SupportedCuts",
+      "CutAncestors",
+      "GuardCutBounds",
+      "CutCompletion",
+      "SourceSupportedCuts"
+    ],
+    "TwoSupportedFinal": [
+      "TwoSupportedRemainingGuard",
+      "ThreeDonorMenus",
+      "ProfileConstruction"
+    ],
+    "TwoSupportedMissingBound": [
+      "TwoSupportedCuts",
+      "CutTripleSafety"
+    ],
+    "TwoSupportedRemainingGuard": [
+      "TwoSupportedMissingBound",
+      "TwoSupportedSourceValues"
+    ],
+    "TwoSupportedSourceValues": [
+      "TwoSupportedCuts",
+      "SupportedSourceMenus"
+    ],
+    "VacantMenus": [
+      "InitialCut"
+    ],
+    "ZeroMarks": [
+      "NondeadClosing"
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+# Each line is a separate observer's positive real valuation, with no cross-row comparisons.
+# Fields: reference | premises | conclusions. Juxtaposition is addition and a repeated
+# letter counts twice. x,u,y,v denote x,alpha,y,beta. d,e are the two goods of C.
+# U is the old utility, M a core maximum when used, T a whole triple, and H a tested
+# deletion value where used. Unstated comparisons between distinct goods are not assumed.
+B.1 pair improvement at b | d>py | dv>yv
+B.5 high entry covers the old menu | r>=d d>xuv d>py d>e | r>xu r>xv r>uv r>p r>y r>=d r>e
+B.7 low versus high entry | r<d z>dm | z>d z>r
+B.9 role exchange, source a | d>px d>yvu | du>xu
+B.13 singleton after high-low separation | z>dm r<d d>py d>xuv d>e | z>r z>x z>u z>y z>v z>p z>e z>d
+B.14 c covers old A | d>xuv | dp>xu
+B.15 failed final test | eh>dp d>r | eh>d eh>r
+B.18 pool-bottom exclusion at xi | px>U U>=vx | p>v
+B.18 pool-bottom exclusion at zeta | py>U U>=uy | p>u
+B.22 marked row rejects Q, L is the larger A-good | d>pL L>=x | d>px
+B.24 reversed improvement at a | d>px | du>xu
+B.26 reversed high entry | r>=d d>yvu d>px d>e | r>yv r>yu r>vu r>p r>x r>e
+B.31 high-low separation | z>dm r<d | z>r z>d
+B.32 and B.33, failed direct test | eh>dp d>r d>yvu | eh>r dp>yv
+B.35 only mixed deletions can reject C | d>xu d>p d>y | de>xu de>p de>y
+B.36 x an allocated favourite | x>=u x>=d x>=e p>xu p>xv | p>uv py>xu py>xv py>uv py>d py>e
+B.37 favourite in C, f=d | d>=x d>=u p>de p>dv | p>x p>u p>xv p>uv p>d p>e
+B.38 old A covers every allocated individual and p | xu>py p>de d>=x d>=u d>=y d>=v | xu>p xu>d xu>e xu>x xu>u xu>y xu>v
+B.41 p beats all T tails at eta | y>=x y>=u y>=v y>=d y>=e p>yu p>yv p>ye | p>xu p>xv p>uv p>d p>y p>e
+B.42 eta covers the new menu | y>=x y>=u y>=v y>=d p>yu p>yv | pe>xu pe>xv pe>uv pe>d pe>y
+B.45 if alpha maximises, both mixed deletions fall short | d>vu u>=x | xv<de uv<de
+B.45 combine comparisons | xv>de xv>dy d>px d>vu d>vy | x>u v>pe v>py d>px xv>dy xv>de
+B.47 c source comparison | ex<=de p<=e uv<d ue<d ve<d ye<d | x<=d p<d u<d v<d y<d e<d
+B.49 closure at w | v>pe d>vy | d>ey
+B.50 c covers all Z deletions | p<=e eu<d ev<d uv<d y<d e<d | xd>pu xd>pv xd>uv xd>y xd>e
+B.52 final pair at eta | y>=x y>=u y>=v y>=e p>yu p>yv p>ye | pd>x pd>u pd>yv pd>ye pd>ve
+D.2 replace beta by e | de<=yv d>y xv<d uv<d xu<d | e<v xe<d ue<d xu<d
+D.4 all residual goods below d | xu<d ve<d d>=y p<=e | x<d u<d v<d e<d p<d
+D.5 gain at b | d>y | dv>yv
+D.11 and D.12 separation | z>pd h<d | z>d z>h
+D.17 c covers p with best pair | H>=y H>=e p<=e | H>=p
+D.19 c nonlosing in complete menu | y>d | ye>de
+D.22 and D.23 high entry | h>pd | h>d
+D.24 nonlosing complement protects private tail | P>=U U>=h | P>=h
+D.26 high entry cannot be upstream | h>Q Q>=M t<M | h>M h>t
+D.30 P reaches residual maximum at y | vd>=y y>T | vd>T
+D.30 P reaches residual maximum at beta or D | v>T | vd>T
+D.30 P reaches residual maximum at D | d>T | vd>T
+D.31 remaining maximum at y | vd<y y>xue p<=e | y>v y>d y>x y>u y>e y>p
+D.33 origin pair dominance | ud<=xu ue<=xu | d<=x e<=x
+D.33 origin nonloss in first candidate | v>=u | xv>=xu
+D.35 origin mixed triple deletions | d<=x e<=x v<u | vd<xu ve<xu
+D.37 source with old deletion guard improves from whole T | xe>U | xue>U
+D.39 target comparison at j | xv>U U>=yv | x>y
+D.40 actual pair covers whole T | vd>=M M>xue | vd>xue
+D.41 p-only maximum at j | p>xue x>y p>vd | p>x p>u p>e p>y p>v p>d pd>xue
+D.44 later active row | p=M M>T | p>T
+D.46 x at least y after triple rejection | x>=y x>ude p<=u | xv>y xv>ude xv>p
+D.46 y exceeds x and whole triple | y>x y>ude u>v p<=u | y>ud y>ue y>de y>p y>v
+D.48 first q test | H>hy H>=p y>=x y>=u y>=v y>=d y>=e | H>h H>=p H>x H>u H>v H>d H>e
+D.50 second q test | p>H H>hy y>=x y>=v y>=d y>=e | p>h p>y p>x p>v p>d p>e
+D.52 p at w | p=M M>H p>h | p>H p>h
+D.53 first good at c | h>ude h>U U>=M | h>ud h>ue h>de h>M
+D.54 favourite at a | y>xv y>ude p<=u | y>x y>u y>v y>d y>e y>p
+D.56 actual gain at a | y>x | yu>xu
+D.57 source a appending p | p<=u d<=x e<=x | pd<=xu pe<=xu
+D.57 source b appending p | p<=v d<=y e<=y | pd<=yv pe<=yv
+D.60 own-favourite source inactivity | p<=v g<=y | pg<=yv
+D.61 two strict differences at c | xv>U U>=yv U>=xu | x>y v>u
+D.65 source-guard shortcut rules out the third branch | xv>U U>=yv T=xue | T>y
+D.66 regional transition at a | ud<=xu ue<=xu | d<=x e<=x
+D.67 mixed deletion repair | x>=d x>=e u>v | xu>vd xu>ve
+D.68 c maximum outside T | x>y p<=e M>xue | M>x M>u M>e M>p M>y
+D.70 source rejects triple with x at least y | x>=y x>ude p<=u | xv>ude xv>=y xv>p
+D.70 y global once J and T fail | y>xv y>ude p<=u | y>x y>v y>u y>d y>e y>p
+D.71 earliest source's own favourite | g<=x p<=u | pg<=xu
+D.73 actual best deletion over pair | H>xv x=M | H>M
+D.74 high entry at a | h>H H>xv x=M | h>M h>H
+D.75 early bound retains old floor | H<L L<=U | H<U
+D.76 y replaces x | y>=x xd>U | yd>U
+D.77 favourite x gains in source c test | x>d | xe>de
+D.81-D.82 two-F bound at c, G=d F=e | ve<d xv>de | x>ee x>e
+D.83 opposite active endpoint | pu>U U>=px U>=pd | u>x u>d
+D.85 core maximum locations at a | xd<=xu xe<=xu p<=u | d<=u e<=u p<=u
+D.86 q holds its allocated favourite L=y | L=y p<=L x<=L d<=L u<=L | y>=p y>=x y>=d y>=u
+D.87 q holds p above its allocated favourite | p>y x<=y d<=y u<=y | p>x p>d p>u
+D.87 sole foreign pair at v | u>x u>d | uy>x uy>d
+D.88 entry coverage at b | h<y y=M | py>h yu>h py>M yu>M
+E.2 fixed holder if y maximal | y>de pd>U U>=r | py>pd py>r
+E.3 and E.5 fixed-holder dominance | r>pu r>py U>=r pd>U U>=px | d>u d>y d>x
+E.6 outside label at s | h<L L=p | h<p
+E.7 actual r,alpha pair at s | r>py p=M | ru>M
+E.8-E.10 b entry and partner | r>py r>ye r>yu r<=yv | v>p v>e v>u
+E.11 source cover of old tail | h>r r>U U>=M | h>r h>M
+E.16 source-return subtraction | ue>U U>=pu | e>p
+E.16 later maximum at y | y>e y>=x ue>U | uy>U
+E.18 third private entry at c | t>U U>=r U>=M | t>r t>M
+E.23 c endpoint gives its own safe floor | ud>U U>=r U>=M | ud>r ud>M
+E.26 c or b row at the triple | r>yu y>=d y>=e de<y | r>ud r>ue r>de
+E.27 only remaining deletion at s | p>de u<d | py>de py>ue
+E.27 difference at s | ud>py p>de | u>ye
+E.28-E.29 b covers all triple deletions | r>yu r<=yv vd<y ve<y de<y | v>u ud<y ue<y de<y
+E.30 actual triple at s | ud>py p=M | ude>M
+E.33 first branch at b | r>=t r>y y=M M>=g | r>=t r>M r>g
+E.33 second branch at b | t>r r>M | te>r te>M
+E.33 third branch at a | t>r r>U U>=M | t>r t>M
+E.36 first c good | t>U U>=r U>=M | t>r t>M
+E.37 b covers exposed h | r>y y>h y=M | r>h r>M
+E.39 c covers exposed r and core | P>=E E>=r E>=M | P>=r P>=M
+E.41 b threshold | H<y | H<yu H<ye
+E.45 source c chooses D0 | pd>=r E=pd E>=M H<E | pd>=M pd>H E>=r
+E.45 source c chooses r | r>pd E=r E>=M H<E | r>=M r>H E>pd
+E.48 inside row and b | z<L L<=U | z<U
+E.53 only real floors after rematching | V>=U U>=r U>=M | V>=r V>=M
+E.54 high a | z>h h>r r>U U>=M | z>r z>M
+E.55 high c | z>E E>=r E>=M | z>r z>M
+E.59-E.60 residual with G favourite | xe<r e=M u<=e | r>M xu<r
+E.60 residual with beta favourite | ve<r v>=d xu<=de v=M | r>M xu<r
+E.60 b covers two mixed deletions | r>ye r<=yv xv<y uv<y | e<v xe<y ue<y
+E.60 s covers all triple deletions | d>=x d>=u d>=e p>de | pd>xu pd>xe pd>ue
+E.63 outside-good cut at b | t<L L=y | t<y py>t
+E.66 source b at restored triple | r>y H<y | r>H
+E.66 holder s at restored triple | p=M H<p | py>M py>H
+E.71 tested source in swapped assignment | t>=h h>U U>=M | t>=h t>M
+E.72 repaired suffix, source c | h>t t>U U>=M | h>t h>M
+E.73-E.75 new entry chain at b | h<y t>y U>=t | U>h t>h
+E.76 tested a, core maximum at least the old tail | M>=t M>=g P>=M | P>=t P>=g
+E.76 tested a, old tail at least the core maximum | t>=M M>=g P>=t | P>=M P>=g
+E.76 other source c, shared singleton covers both tails | h>t t>U U>=M M>=g | h>U h>g

@@ -1,0 +1,200 @@
+# Reference and branch | bundles | pool | additional physical old goods
+# Core alphabet: x,u = x,alpha; y,v = y,beta; d,e = the two C-goods; p = pool good.
+# h,r,t,z are distinct old singletons local to each line. Order of recipients
+# and any path interiors are described in the corresponding mathematical notes.
+# A hyphen means empty. Generic deletions below have a representative labelling.
+# Additional choices of labels are exercised by check_cases.py.
+B.1 first menu, six recipient arrangements | xuv py de | - | -
+B.1 opposite C favourites, two assignments | xuv dp ey | - | -
+B.4 opposing deletion xe, remaining u,v | py xe dv ru | - | r
+B.5 high private entry | py de xuv t r | - | rt
+B.8 reversed three-block menu | yvu px de | - | -
+B.9 reversed high entry | px de yvu r t | - | rt
+B.10 unenvied spokes, high triple | px du yve | - | -
+B.10 unenvied spokes, low triple | xu yve dp | - | -
+B.10 c path to ey | ey px du | v | -
+B.10 c path to ev | ev px du | y | -
+B.10 b path to ey | ey xuv dp | - | -
+B.11 unenvied spokes, high triple | py dv xue | - | -
+B.11 unenvied spokes, low triple | xue yv dp | - | -
+B.11 c path to ex | ex py dv | u | -
+B.11 c path to eu | eu py dv | x | -
+B.12 H opponent, ex spoke | ex uy dv rp | - | r
+B.12 Q opponent, eu spoke | eu px dv ry | - | r
+B.13 separated ex spoke | py ru ex dv z | - | rz
+B.13 separated eu spoke | py rx eu dv z | - | rz
+B.14 last triple | xue yv dp | - | -
+B.15 larger A-good x | py ru dv ex | - | r
+B.15 larger A-good u | py rx dv eu | - | r
+B.16 reverse edge | yv px de | u | -
+B.16 successive edges | yv de px | u | -
+B.17 common head, first B-good | de px uy | v | -
+B.17 common head, second B-good | de px uv | y | -
+B.18 simultaneous crossed pairs | xv uy de | p | -
+B.19 third-region test | de px uy | v | -
+B.20 other regional test | de py vx | u | -
+B.21 two ordinary paths, or three with mark | xv uy de | p | -
+B.22 opposite triple, both single and three path variants | yvu px de | - | -
+B.22 after naming y for optional a-to-b | xuv py de | - | -
+B.23 reversed menu | yvu px de | - | -
+B.24 opposite favourites | yvu dp ex | - | -
+B.25 representative opposing pair eu | px eu dv ry | - | r
+B.26 two detached suffixes | px de yvu t r | - | rt
+B.28 c path to ey | du px ey | v | -
+B.28 c path to ev | du px ev | y | -
+B.29 c witness of xv | du ey xv | p | -
+B.30 high-entry test | ev py dx ru | - | r
+B.31 separated b suffixes | px ry ev du z | - | rz
+B.32 final triple | xu yve dp | - | -
+B.33 larger B-good y | px rv du ey | - | r
+B.33 larger B-good v | px ry du ev | - | r
+B.5 two-origin test | uy px de | v | -
+B.5 three-origin test | de px uy | v | -
+B.5 simultaneous crosses | xv uy de | p | -
+B.34 acceptance tests | xuv py de | - | -
+B.36 first allocated favourite, old A | de py xu | v | -
+B.36 first allocated favourite, x beta | de py xv | u | -
+B.37 second allocated favourite, old C | xu py de | v | -
+B.37 second allocated favourite, f beta | xu py dv | e | -
+B.38 three-path priority test | de py xu | v | -
+B.40 three path targets | px yu dv | e | -
+B.42 changed pair partition | dy xuv pe | - | -
+B.44 first partial test | yv px de | u | -
+B.44 second partial test | uv px de | y | -
+B.46 top-two test | uv px dy | e | -
+B.47 c-origin spoke | pd ex yv | u | -
+B.48 a-origin beta spoke | ve px du | y | -
+B.48 a-origin y spoke | ye px du | v | -
+B.48 c-origin beta spoke | dy px ve | u | -
+B.48 c-origin y spoke | dv px ye | u | -
+B.48 b-origin beta spoke | ve py xu | d | -
+B.49 p alpha test | xv pu de | y | -
+B.49 p beta test | dx uy pv | e | -
+B.50 first final menu | puv ye xd | - | -
+B.51 second final menu | xd ye puv | - | -
+B.52 final triple | xu yve pd | - | -
+D.1 b best pair example | py xv de | u | -
+D.3 c best pair example | py dv xu | e | -
+D.6 c guard | py ex du | v | -
+D.7 b guard | py ex du | v | -
+D.8 a guard | ex yv pd | u | -
+D.10 low private entry | ru yv pd ex | - | r
+D.13 low upstream bound | py xu dv h | e | h
+D.14 separated high entry | py ex dv r | u | r
+D.15 final triple | xue yv pd | - | -
+D.16 c ancestry of w | py de xu | v | -
+D.16 b pair test | py xv de | u | -
+D.17 c pair test, d is singleton | py d xv | ue | -
+D.18 old b or c guard | py xv de | u | -
+D.18 source-only menu | xuv pd ye | - | -
+D.21 low guard entry | hu pd ye xv | - | h
+D.22 tested upstream singleton | py xu h de | v | h
+D.23 high guard entry | py xv h de | u | h
+D.25 upstream singleton | py xu h de | v | h
+D.27 low private entry in application | hu py de xv | - | h
+D.28 high private entry in application | py xv h de | u | h
+D.29 first c exit | py xue vd | - | -
+D.30 second c exit | xue py vd | - | -
+D.31 third c exit | xue py vd | - | -
+D.33 first source menu | xv py deu | - | -
+D.34 guard repair | xv py he ud | - | h
+D.35 second source menu | xu py dev | - | -
+D.35 guard repair | xu py he vd | - | h
+D.37 c guard of T | xue vd py | - | -
+D.39 j receives T | vd xue py | - | -
+D.40 j receives P | xue py vd | - | -
+D.41 p favourite | xue yv pd | - | -
+D.42 fixed source pair | py ud xv | e | -
+D.43 regional test | xv ud py | e | -
+D.45 source-only test | xv py deu | - | -
+D.49 q receives maximising deletion | de py hu xv | - | h
+D.50 p above best deletion | pd ye hu xv | - | h
+D.52 h at q | hy p deu xv | - | h
+D.53 a receives first block | xv py deu | - | -
+D.53 c receives h via full path | deu py xv h | - | h
+D.55 private h at a | h py deu xv | - | h
+D.56 b-active target in C | pd xv yu | e | -
+D.57 append pool good to C | xu yv dep | - | -
+D.58 unique a endpoint | pd xv yu | e | -
+D.60 sole possible loser a | px y de | vu | -
+D.61 fixed c:J disjoint cut pair | py xv du | e | -
+D.64 two source gains | du xv py | e | -
+D.64 new nonsource's own private entry | py xv he ud | - | h
+D.65 three complementary source exits | py xue vd | - | -
+D.66 a nonlosing first menu | xv py deu | - | -
+D.67 first mixed-deletion repair | xv py he ud | - | h
+D.67 second mixed-deletion repair | xu py he vd | - | h
+D.68 source incumbent test | xue vd py | - | -
+D.69 global safe complement menu | xue py vd | - | -
+D.70 alternative source menus | deu py xv | - | -
+D.70 opposing b or a exchange | pd xv yu | e | -
+D.70 append p to C | xu yv dep | - | -
+D.71 initial three-source menu | xuv py de | - | -
+D.71 b or a reach of J | py xv de | u | -
+D.72 origin favours alpha | deu py h xv | - | h
+D.73 origin covers h with best deletion | de py hu xv | - | h
+D.74 h beats best deletion | h py deu xv | - | h
+D.5.1 a-side no-switch | ue px yv | d | -
+D.5.1 simultaneously preferred crosses | xe ud yv | p | -
+D.76 c favours x | pd xe yv | u | -
+D.77 early guard, c favours beta | y xd v | pue | -
+D.78 late guard, c favours beta | xu yd v | pe | -
+D.79 early guard, c favours G=d | y xe d | puv | -
+D.79 late guard, c favours G=d | xu ye d | pv | -
+D.81 high best-pair test, G=d | py xd uv | e | -
+D.82 impossible pF target | pe xd yv | u | -
+D.85 a guard of xF | xe pu yv | d | -
+D.86 early guard, q favours y | y xd pu | ve | -
+D.87 early guard, q favours p | p xd uy | ve | -
+D.87 late table, alpha favourite | u yd xv | pe | -
+D.87 late table, x favourite | x yd pu | ve | -
+D.87 late table, y favourite | y xd pu | ve | -
+D.87 late table, beta favourite | v xd pu | ye | -
+D.89 private a entry | hu py de xv | - | h
+D.90 private c entry, no active target | xu yv dep | - | -
+D.90 private c entry, active target | pd xv he yu | - | h
+E.2 fixed holder y-max test | h ru de py xv | - | hr
+E.4 t=y | h ru de py xv | - | hr
+E.4 t=alpha | h ry de pu xv | - | hr
+E.7 first b test | h py de ru xv | - | hr
+E.9 second b test | ru ye h pd xv | - | hr
+E.10 third b test | re yu h pd xv | - | hr
+E.11 r-side alpha,y | uy xv h rp de | - | hr
+E.13 b-reached deletion | pd xv uy | e | -
+E.14 c-reached alpha,G | pd ue yv | x | -
+E.15 priority gate | ue xv y | pd | -
+E.18 opposite alpha | ye xv pu h rd t | - | hrt
+E.19 a-region alpha,G | ue px yv | d | -
+E.21 a-region alpha,F | ud px yv | e | -
+E.22 b-region alpha,F | ye ud px | v | -
+E.23 nonsource c-region guard | ye xv ud h rp t | - | hrt
+E.24 source c guard | ye xv h rp ud | - | hr
+E.26 triple at c | py xv h r ude | - | hr
+E.30 triple at s | ude xv r h py | - | hr
+E.33 first source test | uy pd xv te r h | - | hrt
+E.33 second source test | uy pd xv r te h | - | hrt
+E.33 third source test | uy pd xv t re h | - | hrt
+E.36 first c-path good need not be private | pd xv uy h re t | - | hrt
+E.37 source a test | xe r hv pd yu | - | hr
+E.39 source c test | h rv xe pd yu | - | hr
+E.44 D0 at c: r stays with old owner | h yu pd xv r | e | hr
+E.44 r at c: D0 at s | h yu r xv pd | e | hr
+E.49 append free good to z | h yu r xv pd ze | - | hrz
+E.54 high a | pd yu xv z re h | - | hrz
+E.55 high c | pd yu xv h re z | - | hrz
+E.56 a-reached xG | xe pu yv | d | -
+E.56 c-reached xG | pd xe yv | u | -
+E.56 b-reached xG | pd yu xe | v | -
+E.58 singleton r source test | h rv xe pd yu | - | hr
+E.60 final opposite alpha | xue yv r pd | - | r
+E.61 a-side alpha,F | ud px yv | e | -
+E.61 b-side alpha,F | py ud xv | e | -
+E.64 private c guard | py te xv ud | - | t
+E.65 a-reached alpha,G | ue px yv | d | -
+E.65 c-reached alpha,G | pd ue yv | x | -
+E.65 b-reached alpha,G | pd xv ue | y | -
+E.66 final unique-anchor assignment | h r ude py xv | - | hr
+E.69 hypothetical b ancestry after swap | py ev xu | d | -
+E.71 first swapped entry test | t yd hu px ev | - | ht
+E.72 second swapped entry test | h py xu td ev | - | ht
+E.76 swapped triple deletion test | h tu dy px ev | - | ht
