@@ -22,10 +22,23 @@ The bibliography contains plain identifiers, not outbound links. The PDF figures
 
 Use Lean **4.36.0** and the exact Mathlib revision pinned in [lakefile.lean](lean/lakefile.lean) and [lake-manifest.json](lean/lake-manifest.json). The first build requires the standard pinned Lean and Mathlib dependencies unless they are already installed. No other companion repository is needed. The two Lake files contain the package-manager settings for those dependencies.
 
+Prerequisites: Bash, Python 3.10 or newer, Git and [elan](https://github.com/leanprover/elan). Network access and disk space are needed for the initial dependency installation.
+
 From the repository root:
-```sh
-bash lean/scripts/verify.sh
-```
-On a fresh installation, Mathlib's compiled cache can be fetched with `cd lean && lake exe cache get` before running the script. It checks deterministic regeneration, builds the modular and standalone targets with warnings as errors, replays the standalone environment using Lean’s `leanchecker`, and checks the transitive axiom list at the final theorem in both representations. The only permitted axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+
+1. Install the pinned Lean toolchain:
+   ```sh
+   elan toolchain install leanprover/lean4:v4.36.0
+   ```
+2. Fetch the pinned Mathlib cache:
+   ```sh
+   (cd lean && lake exe cache get)
+   ```
+3. Run the verification script:
+   ```sh
+   bash lean/scripts/verify.sh
+   ```
+
+The script checks deterministic regeneration, builds the modular and standalone targets with warnings as errors, replays the standalone environment using Lean’s `leanchecker`, and checks the transitive axiom list at the final theorem in both representations. The only permitted axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
 The modular endpoint is [MainProof.lean](lean/EFXExcessFour/MainProof.lean). [Playground.lean](lean/Playground.lean) imports only Mathlib, not a local project module. The generator should reproduce its bytes exactly. See [Lean output](LEAN-OUTPUT.md) for the theorem and axiom lines to check.

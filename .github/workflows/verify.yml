@@ -1,0 +1,43 @@
+name: Lean verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install elan
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify modular and standalone proofs
+        shell: bash
+        run: |
+          set -euo pipefail
+          elan toolchain install leanprover/lean4:v4.36.0
+          {
+            printf 'Commit: %s\nUTC: %s\n' "$GITHUB_SHA" "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            (cd lean && lake env lean --version)
+            sha256sum lean/Playground.lean lean/EFXExcessFour/MainProof.lean lean/EFXExcessFour/Core.lean lean/lake-manifest.json
+          } | tee "$RUNNER_TEMP/environment.log"
+          (cd lean && lake exe cache get)
+          bash lean/scripts/verify.sh | tee "$RUNNER_TEMP/verification.log"
+          {
+            echo '## Modular and standalone Lean verification passed'
+            echo
+            sed 's/^/    /' "$RUNNER_TEMP/environment.log"
+            grep -F 'depends on axioms:' "$RUNNER_TEMP/verification.log" | sed 's/^/    /'
+          } >> "$GITHUB_STEP_SUMMARY"
